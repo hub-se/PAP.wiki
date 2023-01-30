@@ -1,0 +1,1 @@
+Here we'll provide the patterns and observer templates as Figures. 
