@@ -1,4 +1,4 @@
-Observers can be found here.
+Observers can be found [here](Observers).
 
 Our PAPs so far are:
 * [Adding a Response](Adding-response)
